@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Minimalist House Icon -->
+  <polyline points="15,45 50,15 85,45" fill="none" stroke="#36454F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="25,37 25,85 75,85 75,37" fill="none" stroke="#36454F" stroke-width="4" stroke-linejoin="round"/>
+  <polyline points="40,85 40,55 60,55 60,85" fill="none" stroke="#36454F" stroke-width="4" stroke-linejoin="round"/>
+</svg>
